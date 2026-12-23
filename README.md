@@ -1,5 +1,7 @@
 # Mohawk University films
 
-The narrated course films, served at https://media.mohawkuniversity.org/lectures/<course>.mp4
-from Cloudflare R2. Each push sends new and changed films to the bucket (see .github/workflows/upload.yml).
-The course pages, captions and cover images stay on mohawkuniversity.org.
+The narrated course films, published with GitHub Pages at
+https://media.mohawkuniversity.org/lectures/<course>.mp4
+
+The course pages, captions and cover images stay on mohawkuniversity.org; only the films live here.
+To publish a new or remade film, put it in lectures/ under the course's name and push.
