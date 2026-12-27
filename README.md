@@ -1,3 +1,5 @@
+![Mohawk University, Media](.github/banner.png)
+
 # Mohawk University films
 
 The narrated course films, published with GitHub Pages at
